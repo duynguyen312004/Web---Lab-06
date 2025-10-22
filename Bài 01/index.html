@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <!-- Giúp trang hiển thị đẹp trên mọi thiết bị -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cửa hàng sách ABC</title>
+</head>
+
+<body>
+    <!-- ====== HEADER ====== -->
+    <header>
+        <h1>Cửa hàng sách ABC</h1>
+        <nav>
+            <a href="#gioi-thieu">Giới thiệu</a>
+            <a href="#san-pham">Sản phẩm</a>
+            <a href="#lien-he">Liên hệ</a>
+        </nav>
+    </header>
+
+    <!-- ====== MAIN ====== -->
+    <main>
+        <!-- Giới thiệu -->
+        <section id="gioi-thieu">
+            <h2>Giới thiệu</h2>
+            <p>Chúng tôi chuyên cung cấp các đầu sách về công nghệ, kỹ năng sống và tiểu thuyết.</p>
+        </section>
+
+        <!-- Danh sách sản phẩm -->
+        <section id="san-pham">
+            <h2>Sản phẩm nổi bật</h2>
+            <!-- Danh sách sản phẩm -->
+            <div id="product-list">
+                <!-- Mỗi sản phẩm là 1 khối article -->
+                <article class="product-item">
+                    <img src="https://picsum.photos/seed/book1/400/240" alt="Sách Clean Code">
+                    <h3 class="product-name">Clean Code</h3>
+                    <p>Sổ tay hướng dẫn lập trình viên viết mã sạch.</p>
+                    <p class="price">320.000đ</p>
+                </article>
+
+                <article class="product-item">
+                    <img src="https://picsum.photos/seed/book2/400/240" alt="Sách Deep Work">
+                    <h3 class="product-name">Deep Work</h3>
+                    <p>Phương pháp làm việc tập trung, hiệu quả cao.</p>
+                    <p class="price">210.000đ</p>
+                </article>
+
+                <article class="product-item">
+                    <img src="https://picsum.photos/seed/book3/400/240" alt="Sách Atomic Habits">
+                    <h3 class="product-name">Atomic Habits</h3>
+                    <p>Thói quen nhỏ, thành công lớn.</p>
+                    <p class="price">199.000đ</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Form liên hệ -->
+        <section id="lien-he">
+            <h2>Liên hệ / Đăng ký nhận tin</h2>
+            <form>
+                <label for="name">Tên của bạn</label>
+                <input id="name" type="text" placeholder="Nguyễn Văn A" required>
+
+                <label for="email">Email</label>
+                <input id="email" type="email" placeholder="abc@example.com" required>
+
+                <label for="message">Nội dung</label>
+                <textarea id="message" rows="4" placeholder="Tôi muốn hỏi về..."></textarea>
+
+                <button type="submit">Gửi</button>
+            </form>
+        </section>
+    </main>
+    <!-- ========== FOOTER ========== -->
+    <footer>
+        <p>Cửa hàng Sách ABC • 165 Xã Đàn, Hà Nội • Hotline: 0123 456 789</p>
+    </footer>
+</body>

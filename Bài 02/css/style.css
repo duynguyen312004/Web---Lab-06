@@ -1,0 +1,138 @@
+/* ==========================
+   PHẦN CHUNG TOÀN TRANG
+========================== */
+body {
+  font-family: sans-serif;  /* Font chữ dễ đọc */
+  line-height: 1.6;
+  margin: 0;
+  background-color: #fafafa;
+}
+
+/* Giới hạn chiều rộng nội dung, căn giữa */
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* ==========================
+   HEADER + MENU
+========================== */
+header {
+  background: #222;     /* Màu nền tối */
+  color: white;
+  padding: 16px 20px;
+  position: sticky;     /* Giữ cố định khi cuộn */
+  top: 0;
+}
+
+/* Menu ngang */
+nav ul {
+  list-style: none;     /* Bỏ dấu chấm */
+  margin: 0;
+  padding: 0;
+  display: flex;        /* Nằm ngang */
+  gap: 20px;            /* Khoảng cách giữa các mục */
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* ==========================
+   DANH SÁCH SẢN PHẨM
+========================== */
+#product-list {
+  display: flex;        /* Hiển thị ngang */
+  flex-wrap: wrap;      /* Tự động xuống hàng */
+  gap: 20px;            /* Khoảng cách giữa các sản phẩm */
+}
+.product-item {
+  flex: 1 1 30%;        /* Mỗi sản phẩm chiếm khoảng 30% chiều ngang */
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 10px;
+  background: white;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.product-item img {
+  width: 100%;
+  border-radius: 6px;
+}
+.product-name {
+  font-weight: bold;
+  margin: 8px 0 5px;
+}
+.price {
+  color: #d32f2f;
+  font-weight: bold;
+}
+
+/* ==========================
+   FORM LIÊN HỆ
+========================== */
+form {
+  max-width: 400px;       /* Căn giữa form */
+  margin: 30px auto;
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 8px;
+  background: #fff;
+}
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: 600;
+}
+input, textarea, button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  box-sizing: border-box;
+}
+button {
+  background: #333;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover {
+  background: #555;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 0.9rem;
+}
+
+/* ==========================
+   RESPONSIVE DESIGN (MOBILE)
+========================== */
+/* Khi màn hình nhỏ hơn 600px */
+@media (max-width: 600px) {
+  /* Menu dọc */
+  nav ul {
+    flex-direction: column;
+  }
+
+  /* Danh sách sản phẩm 1 cột */
+  #product-list {
+    flex-direction: column;
+  }
+  .product-item {
+    flex: 1 1 100%;
+  }
+}

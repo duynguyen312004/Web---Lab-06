@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8">
+    <title>Cửa hàng Sách ABC</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- ========== HEADER ========== -->
+    <header>
+        <h1>Cửa hàng Sách ABC</h1>
+        <nav>
+            <ul>
+                <li><a href="#gioi-thieu">Giới thiệu</a></li>
+                <li><a href="#san-pham">Sản phẩm</a></li>
+                <li><a href="#lien-he">Liên hệ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ========== MAIN ========== -->
+    <main>
+        <!-- Giới thiệu -->
+        <section id="gioi-thieu">
+            <h2>Giới thiệu</h2>
+            <p>Chúng tôi chuyên cung cấp các đầu sách công nghệ, kỹ năng và tiểu thuyết chất lượng cao.</p>
+        </section>
+
+        <!-- Sản phẩm -->
+        <section id="san-pham">
+            <h2>Sản phẩm nổi bật</h2>
+
+            <!-- Ô tìm kiếm -->
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Tìm kiếm sản phẩm...">
+                <button id="searchBtn">Tìm</button>
+            </div>
+
+            <!-- Nút thêm sản phẩm -->
+            <button id="addProductBtn">Thêm sản phẩm mới</button>
+
+            <!-- Form thêm sản phẩm (ẩn lúc đầu) -->
+            <form id="addProductForm" class="hidden">
+                <h3>Thêm sản phẩm mới</h3>
+
+                <label for="newName">Tên sản phẩm</label>
+                <input id="newName" type="text" placeholder="Nhập tên sản phẩm" required>
+
+                <label for="newPrice">Giá (VNĐ)</label>
+                <input id="newPrice" type="number" min="1" placeholder="Ví dụ: 250000" required>
+
+                <label for="newDesc">Mô tả</label>
+                <textarea id="newDesc" rows="3" placeholder="Mô tả ngắn gọn..." required></textarea>
+
+                <label for="newImage">Ảnh sản phẩm</label>
+                <input id="newImage" type="file" accept="image/*" required>
+
+                <p id="errorMsg" style="color:red; font-weight:600;"></p>
+
+                <button type="submit">Thêm</button>
+                <button type="button" id="cancelBtn">Hủy</button>
+            </form>
+
+            <!-- Danh sách sản phẩm -->
+            <div id="product-list">
+                <article class="product-item">
+                    <img src="images/dac_nhan_tam.png" alt="Đắc Nhân Tâm">
+                    <h3 class="product-name">Đắc nhân tâm</h3>
+                    <p>Dạy con người về cách sống.</p>
+                    <p class="price">320.000đ</p>
+                </article>
+
+                <article class="product-item">
+                    <img src="images/deep_work.png" alt="Deep Work">
+                    <h3 class="product-name">Deep Work</h3>
+                    <p>Phương pháp làm việc tập trung, hiệu quả vượt trội.</p>
+                    <p class="price">210.000đ</p>
+                </article>
+
+                <article class="product-item">
+                    <img src="images/machine_learning.webp" alt="Machine Learning">
+                    <h3 class="product-name">Machine Learning</h3>
+                    <p>Giới thiệu về học máy.</p>
+                    <p class="price">199.000đ</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Liên hệ -->
+        <section id="lien-he">
+            <h2>Liên hệ / Đăng ký nhận tin</h2>
+            <form>
+                <label for="name">Tên của bạn</label>
+                <input id="name" type="text" placeholder="Nguyễn Văn A" required>
+
+                <label for="email">Email</label>
+                <input id="email" type="email" placeholder="abc@example.com" required>
+
+                <label for="message">Nội dung</label>
+                <textarea id="message" rows="4" placeholder="Tôi muốn hỏi về..."></textarea>
+
+                <button type="submit">Gửi</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer>
+        <p>Cửa hàng Sách ABC • 165 Xã Đàn, Hà Nội • Hotline: 0123 456 789</p>
+    </footer>
+
+    <!-- Gắn JavaScript -->
+    <script src="main.js"></script>
+</body>
+
+</html>

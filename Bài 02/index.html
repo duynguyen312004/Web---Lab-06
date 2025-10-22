@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8">
+    <title>Cửa hàng Sách ABC</title>
+    <!-- Giúp trang hiển thị chuẩn trên điện thoại (responsive) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Liên kết đến file CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- ========== PHẦN HEADER ========== -->
+    <header>
+        <h1>Cửa hàng Sách ABC</h1>
+
+        <!-- Thanh điều hướng (menu) -->
+        <nav>
+            <ul>
+                <li><a href="#gioi-thieu">Giới thiệu</a></li>
+                <li><a href="#san-pham">Sản phẩm</a></li>
+                <li><a href="#lien-he">Liên hệ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ========== PHẦN MAIN ========== -->
+    <main>
+        <!-- Giới thiệu -->
+        <section id="gioi-thieu">
+            <h2>Giới thiệu</h2>
+            <p>Chúng tôi chuyên cung cấp các đầu sách công nghệ, kỹ năng và tiểu thuyết chất lượng cao.</p>
+        </section>
+
+        <!-- Danh sách sản phẩm -->
+        <section id="san-pham">
+            <h2>Sản phẩm nổi bật</h2>
+            <div id="product-list">
+                <article class="product-item">
+                    <img src="images/dac_nhan_tam.png" alt="Dac Nhan Tam">
+                    <h3 class="product-name">Đắc nhân tâm</h3>
+                    <p>Dạy con người về cách sống</p>
+                    <p class="price">320.000đ</p>
+                </article>
+
+                <article class="product-item">
+                    <img src="images/deep_work.png" alt="Deep Work">
+                    <h3 class="product-name">Deep Work</h3>
+                    <p>Phương pháp làm việc tập trung, hiệu quả vượt trội.</p>
+                    <p class="price">210.000đ</p>
+                </article>
+
+                <article class="product-item">
+                    <img src="images/machine_learning.webp" alt="Machine Learning">
+                    <h3 class="product-name">Machine Learning</h3>
+                    <p>Học máy</p>
+                    <p class="price">199.000đ</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Form liên hệ -->
+        <section id="lien-he">
+            <h2>Liên hệ / Đăng ký nhận tin</h2>
+            <form>
+                <label for="name">Tên của bạn</label>
+                <input id="name" type="text" placeholder="Nguyễn Văn A" required>
+
+                <label for="email">Email</label>
+                <input id="email" type="email" placeholder="abc@example.com" required>
+
+                <label for="message">Nội dung</label>
+                <textarea id="message" rows="4" placeholder="Tôi muốn hỏi về..."></textarea>
+
+                <button type="submit">Gửi</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- ========== PHẦN FOOTER ========== -->
+    <footer>
+        <p>Cửa hàng Sách ABC • 165 Xã Đàn, Hà Nội • Hotline: 0123 456 789</p>
+    </footer>
+</body>
+
+</html>
